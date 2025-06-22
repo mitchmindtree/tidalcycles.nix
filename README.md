@@ -46,7 +46,7 @@ nix develop github:mitchmindtree/tidalcycles.nix
 You can then `exit` the shell these tools will no longer be on the `PATH`.
 
 Note that currently the vim plugin still needs to be installed separately. See
-the "Overlay" section below and the [Nix Vim wiki](https://nixos.wiki/wiki/Vim)
+the "Overlay" section below and the [Vim page on the NixOS Wiki](https://wiki.nixos.org/wiki/Vim)
 for more details.
 
 ## Tidal Project Template
