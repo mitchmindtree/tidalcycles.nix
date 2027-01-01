@@ -3,11 +3,11 @@
     "dirt-samples-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1698439458,
-        "narHash": "sha256-Mp8qBpsOvW9Zguv95Kv7EU6S3ICaF2aO02Wz6xGURtE=",
+        "lastModified": 1742324136,
+        "narHash": "sha256-OzVvy/L6jfEgGx3dMdhe/PkfMAWVV0HQ9wGy500++fw=",
         "owner": "tidalcycles",
         "repo": "dirt-samples",
-        "rev": "9a6dff8f9ec3cd55b287290cf04e01afa6b8f532",
+        "rev": "c74fc80f8db8038f6a33648ffef5ac00a07ad402",
         "type": "github"
       },
       "original": {
@@ -18,11 +18,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1722813957,
-        "narHash": "sha256-IAoYyYnED7P8zrBFMnmp7ydaJfwTnwcnqxUElC1I26Y=",
+        "lastModified": 1798707818,
+        "narHash": "sha256-TbqgSnCgbXo0j6r/7eFWSHj5cYQFL4CGfG7kNivfRgU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "cb9a96f23c491c081b38eab96d22fa958043c9fa",
+        "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
         "type": "github"
       },
       "original": {
@@ -45,34 +45,29 @@
     "superdirt-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1697377840,
-        "narHash": "sha256-9qU9CHYAXbN1IE3xXDqGipuroifVaSVXj3c/cDfwM80=",
-        "owner": "musikinformatik",
-        "repo": "superdirt",
-        "rev": "c7f32998572984705d340e7c1b9ed9ad998a39b6",
-        "type": "github"
+        "lastModified": 1784995711,
+        "narHash": "sha256-bcaa354mqyRcwIMQOm4LALbwsQYxnhuPjF9eEVYULgk=",
+        "rev": "a3046d1e693eb1c7f5502fb1d0a27d59099737f8",
+        "type": "tarball",
+        "url": "https://codeberg.org/api/v1/repos/musikinformatik/SuperDirt/archive/a3046d1e693eb1c7f5502fb1d0a27d59099737f8.tar.gz?rev=a3046d1e693eb1c7f5502fb1d0a27d59099737f8"
       },
       "original": {
-        "owner": "musikinformatik",
-        "repo": "superdirt",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://codeberg.org/musikinformatik/superdirt/archive/develop.tar.gz"
       }
     },
     "tidal-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1712519522,
-        "narHash": "sha256-LbvxQmVxHElidCgvt+w0g1k+QQbNLebK46vtRCgsLeQ=",
-        "owner": "tidalcycles",
-        "repo": "tidal",
-        "rev": "88f09edf6bef2228d5f530dea872b08a9d803066",
-        "type": "github"
+        "lastModified": 1798286324,
+        "narHash": "sha256-A1DR4nsdaRorOrUKcOwGczTAoar0WVO/BQU1YKzW0m4=",
+        "rev": "80c5f6a84793b24c917e96bc1918c8f46a285c13",
+        "type": "tarball",
+        "url": "https://codeberg.org/api/v1/repos/uzu/tidal/archive/80c5f6a84793b24c917e96bc1918c8f46a285c13.tar.gz?rev=80c5f6a84793b24c917e96bc1918c8f46a285c13"
       },
       "original": {
-        "owner": "tidalcycles",
-        "ref": "v1.9.5",
-        "repo": "tidal",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://codeberg.org/uzu/tidal/archive/v1.10.4.tar.gz"
       }
     },
     "vim-tidal-src": {
