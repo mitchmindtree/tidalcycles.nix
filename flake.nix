@@ -12,11 +12,11 @@
       flake = false;
     };
     superdirt-src = {
-      url = "github:musikinformatik/superdirt";
+      url = "https://codeberg.org/musikinformatik/superdirt/archive/develop.tar.gz";
       flake = false;
     };
     tidal-src = {
-      url = "github:tidalcycles/tidal/v1.9.5";
+      url = "https://codeberg.org/uzu/tidal/archive/v1.10.4.tar.gz";
       flake = false;
     };
     vim-tidal-src = {
